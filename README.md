@@ -23,6 +23,7 @@ A real-time computer vision project that applies face detection, background blur
 - Python
 - OpenCV
 - NumPy
+- pandas
 
 ---
 
