@@ -4,7 +4,7 @@ Smart face filter system with real-time detection, blur effects, color filters, 
 
 A real-time computer vision project that applies face detection, background blur, color filters, and dynamic logo positioning using OpenCV.
 
----
+--- -
 
 ## 🚀 Features
 
